@@ -1,1 +1,82 @@
-[{"id": 1, "name": "Strawberry Plush", "cents": 1899, "category": "Plushies", "icon": "🍓", "color": "#f8c8dc"}, {"id": 2, "name": "Lavender Dream Candle", "cents": 1499, "category": "Room Decor", "icon": "🕯️", "color": "#dcc6f5"}, {"id": 3, "name": "Cloud Spa Headband", "cents": 899, "category": "Self-Care", "icon": "🎀", "color": "#c8ead5"}, {"id": 4, "name": "Sweetheart Phone Charm", "cents": 999, "category": "Accessories", "icon": "💗", "color": "#fff0b3"}, {"id": 5, "name": "Happy Thoughts Journal", "cents": 1299, "category": "Accessories", "icon": "📓", "color": "#ffd8bf"}, {"id": 6, "name": "Flower Pillow", "cents": 2499, "category": "Room Decor", "icon": "🌼", "color": "#dcc6f5"}, {"id": 7, "name": "Dreamy Scrunchies", "cents": 799, "category": "Accessories", "icon": "🌈", "color": "#f8c8dc"}, {"id": 8, "name": "Love Yourself Mug", "cents": 1699, "category": "Self-Care", "icon": "☕", "color": "#c8ead5"}]
+[
+  {
+    "id": 1,
+    "name": "Strawberry Plush",
+    "cents": 1899,
+    "category": "Plushies",
+    "icon": "🍓",
+    "color": "#f8c8dc",
+    "description": "Soft, squishy and strawberry sweet — a little plush friend for your space.",
+    "image": "strawberry-plush.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Lavender Dream Candle",
+    "cents": 1499,
+    "category": "Room Decor",
+    "icon": "🕯️",
+    "color": "#dcc6f5",
+    "description": "A calming lavender-inspired candle for a cozy evening ritual.",
+    "image": "lavender-candle.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Cloud Spa Headband",
+    "cents": 899,
+    "category": "Self-Care",
+    "icon": "🎀",
+    "color": "#c8ead5",
+    "description": "A fluffy cloud headband to keep hair back during your self-care routine.",
+    "image": "cloud-headband.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Sweetheart Phone Charm",
+    "cents": 999,
+    "category": "Accessories",
+    "icon": "💗",
+    "color": "#fff0b3",
+    "description": "A playful pink heart charm to dress up your favorite phone or bag.",
+    "image": "heart-phone-charm.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Happy Thoughts Journal",
+    "cents": 1299,
+    "category": "Accessories",
+    "icon": "📓",
+    "color": "#ffd8bf",
+    "description": "A cheerful notebook for little thoughts, goals and daily gratitude.",
+    "image": "happy-journal.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Flower Pillow",
+    "cents": 2499,
+    "category": "Room Decor",
+    "icon": "🌼",
+    "color": "#dcc6f5",
+    "description": "A soft flower-shaped accent pillow for a bright, cozy corner.",
+    "image": "flower-pillow.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Dreamy Scrunchies",
+    "cents": 799,
+    "category": "Accessories",
+    "icon": "🌈",
+    "color": "#f8c8dc",
+    "description": "A trio of soft pastel scrunchies for easy everyday styling.",
+    "image": "pastel-scrunchies.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Love Yourself Mug",
+    "cents": 1699,
+    "category": "Self-Care",
+    "icon": "☕",
+    "color": "#c8ead5",
+    "description": "A charming mug for your morning coffee, tea or little moment of joy.",
+    "image": "heart-mug.jpg"
+  }
+]
