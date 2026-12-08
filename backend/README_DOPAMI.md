@@ -1,53 +1,87 @@
-# Dopami — CSDP 232 Team Activity 5
+# Dopami
 
-Dopami is a student-project demo site with a customer feedback form.
+**CSDP 232 – Internet Programming | Group 4**
 
-## Windows PowerShell
+## Project Overview
+
+Dopami is an online storefront prototype designed to provide an enjoyable shopping experience for customers. The website features lifestyle products, a shopping bag, simulated checkout, and a customer feedback form. It also includes a separate administrative dashboard for managing the product catalog.
+
+## Website Features
+
+### Customer View
+
+- Browse products with images, descriptions, and prices.
+- Filter products by category.
+- Add products to the shopping bag, adjust quantities, and remove items.
+- Complete a simulated checkout and view an order confirmation.
+- Submit feedback through the website.
+
+### Administrator View
+
+- Sign in to a password-protected dashboard.
+- View, add, edit, and delete products.
+- Upload product images.
+- Update the product catalog, with the changes reflected on the customer storefront.
+
+## Technologies Used
+
+| Technology | Purpose |
+| --- | --- |
+| HTML and CSS | Website structure, layout, and styling |
+| JavaScript | Product filtering and shopping bag functionality |
+| Python and Flask | Application routes, form processing, checkout, and administrator access |
+| JSON | Product catalog and feedback storage |
+| Git and GitHub | Version control and team collaboration |
+
+## Project Structure
+
+- `app.py` – Flask application and routes.
+- `catalog.py` – Product catalog management.
+- `models.py` – Feedback storage.
+- `products.json` – Product information.
+- `templates/` – Customer and administrator web pages.
+- `static/` – Stylesheets, JavaScript, and product images.
+- `data/entries.json` – Saved customer feedback.
+- `check_team.py` and `check_admin.py` – Automated functionality tests.
+
+## Running the Website
+
+From the repository root, run the following commands in Windows PowerShell:
+
 ```powershell
 cd backend
 py -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-python app.py
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+$env:DOPAMI_ADMIN_PASSWORD = Read-Host "Demo admin password"
+.\.venv\Scripts\python.exe app.py
 ```
-Open http://127.0.0.1:5000 then submit feedback. Visit http://127.0.0.1:5000/entries to view saved entries.
 
-Stop Flask with Ctrl+C; then run `python check_team.py` to see the 4 checks.
+| Page | Local URL |
+| --- | --- |
+| Customer storefront | http://127.0.0.1:5000/ |
+| Admin dashboard | http://127.0.0.1:5000/admin |
+| Saved feedback | http://127.0.0.1:5000/entries |
 
-**Important:** The `/entries` page is public in this classroom demo; don't enter real personal data or deploy publicly without access controls.
+## Testing
 
-For R1–R5, take screenshots from your actual running local site and paste them into the worksheet. Each team member must write their own exit ticket without AI.
+The final version was tested using the following automated checks:
 
-## Final submission — December 11: product photos and Admin actor
-
-The customer storefront and the separate admin view share a single product catalog
-(`products.json`). Demo catalog photography is AI-generated concept imagery, not
-photographs of real inventory.
-
-### Admin setup (Windows PowerShell, from backend)
 ```powershell
-$env:DOPAMI_ADMIN_PASSWORD = Read-Host "Choose your demo admin password"
-python app.py
+.\.venv\Scripts\python.exe check_team.py
+.\.venv\Scripts\python.exe check_admin.py
 ```
-Visit http://127.0.0.1:5000/admin and enter the password you chose. The
-password is not committed to Git. On macOS/Linux, use
-`export DOPAMI_ADMIN_PASSWORD='your-own-demo-password'` before starting Flask.
 
-- Customers can shop without signing in; the admin has a separate protected dashboard.
-- Admin can add, edit and delete products. The saved JSON catalog is used by
-  the storefront, shopping bag and server-side checkout.
-- Choose existing images or upload a new JPEG, PNG or WebP image in the product form.
-- Sign out when finished. Use dummy data only. This is a local classroom
-  prototype, not a production e-commerce or authentication system.
+| Test | Result |
+| --- | --- |
+| Team Activity 5 functionality | 4/4 passed |
+| Administrator and storefront functionality | 21/21 passed |
+| Total | 25/25 passed |
 
-### Revised diagram and verification
-Open `docs/Dopami_Use_Case_Diagram.svg` from the repository root for the
-corrected UML diagram showing both the Customer and Admin actors. Replace the old
-use case slide/diagram in submission materials with the new diagram.
+## Project Documentation
 
-Run these checks in `backend`:
-```
-python check_team.py
-python check_admin.py
-```
-The tests use temporary JSON files, so no real catalog or feedback is modified.
+- [UML Use Case Diagram](../docs/Dopami_Use_Case_Diagram.svg)
+- [Final Project Presentation](../presentations/Dopami_Final_Presentation_Updated.pptx)
+
+## Project Scope
+
+Dopami is a classroom prototype. Checkout is simulated, and product images are AI-generated concept visuals. The application is intended for local demonstration with sample data rather than live payments or public deployment.
