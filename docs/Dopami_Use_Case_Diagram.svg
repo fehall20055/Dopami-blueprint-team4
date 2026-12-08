@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="Dopami use case diagram. Customer can browse, filter, manage shopping bag, checkout and submit feedback. Admin can sign in, view, add, edit and remove products, view saved feedback and sign out.">
+ <rect width="1200" height="720" fill="#fffaf5"/>
+ <text x="600" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="bold" fill="#392d49">Dopami — Use Case Diagram</text>
+ <rect x="280" y="90" width="640" height="590" rx="14" stroke="#65468b" stroke-width="2.5" fill="#fff"/>
+ <text x="600" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#392d49">Dopami Flask Website</text>
+ <g stroke="#65468b" stroke-width="2" fill="none">
+  <path d="M130 330 L322 185 M130 330 L322 265 M130 330 L322 345 M130 330 L322 425 M130 330 L322 505 M130 330 L322 585"/>
+  <path d="M1070 330 L878 175 M1070 330 L878 245 M1070 330 L878 315 M1070 330 L878 385 M1070 330 L878 455 M1070 330 L878 525 M1070 330 L878 595"/>
+ </g>
+ <g fill="#f8d6e4" stroke="#a75983" stroke-width="1.5">
+  <ellipse cx="442" cy="185" rx="120" ry="31"/><ellipse cx="442" cy="265" rx="120" ry="31"/><ellipse cx="442" cy="345" rx="120" ry="31"/>
+  <ellipse cx="442" cy="425" rx="120" ry="31"/><ellipse cx="442" cy="505" rx="120" ry="31"/><ellipse cx="442" cy="585" rx="120" ry="31"/>
+ </g>
+ <g fill="#e5d9f7" stroke="#8054a1" stroke-width="1.5">
+  <ellipse cx="758" cy="175" rx="120" ry="31"/><ellipse cx="758" cy="245" rx="120" ry="31"/><ellipse cx="758" cy="315" rx="120" ry="31"/>
+  <ellipse cx="758" cy="385" rx="120" ry="31"/><ellipse cx="758" cy="455" rx="120" ry="31"/><ellipse cx="758" cy="525" rx="120" ry="31"/><ellipse cx="758" cy="595" rx="120" ry="31"/>
+ </g>
+ <g font-family="Arial,sans-serif" font-size="16" fill="#392d49" text-anchor="middle" dominant-baseline="middle">
+  <text x="442" y="185">Browse products</text><text x="442" y="265">Filter products</text><text x="442" y="345">Manage shopping bag</text>
+  <text x="442" y="425">Place demo order</text><text x="442" y="505">View confirmation</text><text x="442" y="585">Submit feedback</text>
+  <text x="758" y="175">Sign in</text><text x="758" y="245">View product catalog</text><text x="758" y="315">Add product</text>
+  <text x="758" y="385">Edit product</text><text x="758" y="455">Remove product</text><text x="758" y="525">View saved feedback</text><text x="758" y="595">Sign out</text>
+ </g>
+ <g stroke="#392d49" stroke-width="3" stroke-linecap="round" fill="#fffaf5">
+  <circle cx="130" cy="264" r="17"/><path d="M130 281V341 M100 309H160 M130 341L103 384 M130 341L157 384" fill="none"/>
+  <circle cx="1070" cy="264" r="17"/><path d="M1070 281V341 M1040 309H1100 M1070 341L1043 384 M1070 341L1097 384" fill="none"/>
+ </g>
+ <g font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#392d49" text-anchor="middle"><text x="130" y="418">Customer</text><text x="1070" y="418">Admin</text></g>
+ <text x="600" y="650" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#685a73">Admin catalog changes are saved and reflected in the customer website and checkout.</text>
+</svg>
